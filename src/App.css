@@ -1,0 +1,30 @@
+/* App body background (BLACK area behind card) */
+.app-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+
+  background: #00bfff; /* black background */
+  padding: 20px;
+}
+
+/* Calculator card */
+.calculator-card {
+  background: black;
+  padding: 30px;
+  border-radius: 25px;
+
+  box-shadow: 
+      0 10px 30px rgba(0, 0, 0, 0.4),
+      0 4px 12px rgba(0, 0, 0, 0.2);
+
+  transition: 0.3s ease;
+}
+
+.calculator-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 
+      0 16px 40px rgba(0, 0, 0, 0.45),
+      0 6px 14px rgba(0, 0, 0, 0.25);
+}

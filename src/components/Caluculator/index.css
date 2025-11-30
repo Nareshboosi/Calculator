@@ -1,0 +1,90 @@
+/* Wrapper */
+.calculator-wrapper {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin-top: 40px;
+  font-family: "Poppins", sans-serif;
+}
+
+/* Display */
+.calculator-display {
+  width: 260px;
+  height: 70px;
+  background:white;
+  border-radius: 12px;
+  padding: 20px;
+  text-align: right;
+  font-size: 32px;
+  font-weight: 600;
+  color: rgb(14, 9, 9);
+  margin-bottom: 25px;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.5);
+}
+
+/* Row */
+.calculator-row {
+  display: flex;
+  gap: 12px;
+  margin-bottom: 12px;
+}
+
+/* Default Button Style */
+.calculator-btn {
+  width: 60px;
+  height: 60px;
+
+  background: white;      /* FULL BLACK */
+  color: #000;          /* WHITE TEXT */
+
+  border: none;
+  border-radius: 12px;
+
+  font-size: 20px;
+  font-weight: 500;
+  cursor: pointer;
+
+  box-shadow: 0 4px 10px rgba(0,0,0,0.35);
+  transition: 0.2s ease;
+}
+
+/* Hover */
+.calculator-btn:hover {
+  background: #222;
+  transform: translateY(-3px);
+  color: white;
+}
+
+/* Active Click */
+.calculator-btn:active {
+  transform: scale(0.94);
+}
+
+/* Special Buttons Still Black (But Different Glow) */
+.btn-danger {
+  background:white;
+  color: #ff4b4b;
+  font-weight: 600;
+}
+.btn-danger:hover {
+  background: #1a1a1a;
+}
+
+.btn-warning {
+  background:white;
+  color: #ffb74d;
+  font-weight: 600;
+}
+.btn-warning:hover {
+  background: #1a1a1a;
+}
+
+/* Equal Button */
+.btn-equal {
+  background: white;
+  color: #4caf50;
+  font-weight: 700;
+}
+.btn-equal:hover {
+  background: #1a1a1a;
+}
